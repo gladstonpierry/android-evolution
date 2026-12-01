@@ -2,6 +2,10 @@
 
 A website exploring the history and evolution of Android, from its early versions to modern releases.
 
+## Preview
+
+![Android Evolution Preview](preview.png)
+
 ## About
 
 Android Evolution is a web project dedicated to presenting the history of the Android operating system, highlighting its versions, visual changes, features, and evolution over the years.
