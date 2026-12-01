@@ -1,4 +1,14 @@
 @charset "UTF-8";
+@media (max-width: 768px) {
+  main {
+    width: auto;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+  ul.menu{
+    justify-content: space-around;
+  }
+}
 @font-face {
   font-family: "Carson";
   src: url("Carson\ D.otf") format("truetype");
@@ -17,25 +27,18 @@ h1.cabecalho {
   font-family: carson;
   color: white;
   margin: 0px 0px 20px 0px;
-  padding-top: 2%;
+  padding-top: 10px;
 }
 h1.main {
   font-size: 20pt;
   font-family: android;
   color: #1a5c38;
 }
-h2.main {
-  font-size: 20pt;
-  font-family: android;
-  color: #1a5c38;
-  background: linear-gradient(to right, #76a68b7e, white);
-}
 p.cabecalho {
-  margin: auto;
+  margin: 0 0 0 -4.6%;
   text-align: center;
   font-family: sans-serif;
   color: white;
-  width: 50%;
 }
 p {
   text-indent: 30px;
@@ -62,40 +65,44 @@ header {
   background: linear-gradient(to bottom, #3ace7c, #1a5c38);
   box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.5);
 }
-ul.menu {
-  list-style: none;
-  margin: 15px;
-  display: flex;
-  gap: 16px;
-  color: white;
-  font-family: sans-serif;
-  padding: 2px;
-}
 ul#info {
   list-style-type: "\2714\00A0";
   color: black;
   columns: 2;
   text-align: left;
 }
-li {
-  margin: 0px 0px 0px -5px;
+ul.menu {
+  list-style: none;
+  margin: 20px 0px 30px 4px;
+  display: flex;
+  gap: 5px;
+  color: white;
+  font-family: sans-serif;
+  padding: 0.8px;
 }
 li.menu {
   padding: 5px;
+  cursor: pointer;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
 }
 li.menu:hover {
   background-color: white;
   color: black;
-  cursor: pointer;
-  transition: 0.5s;
-  border-radius: 10px;
+}
+li#u {
+  border-radius: 0 5px 5px 0;
+}
+li {
+  margin: 0px 0px 0px -5px;
 }
 main {
   background-color: white;
   margin: -15px auto 20px auto;
   padding: 20px;
   width: 700px;
-  border-radius: 0px 0px 8px 8px;
+  border-radius: 20px;
   font-family: sans-serif;
   font-size: 18px;
   line-height: 1.6;
