@@ -27,4 +27,4 @@ The project aims to combine information, visual elements, and web development in
 
 ## Author
 
-Developed by [Gladston](https://github.com/Gladston-dev-01).
+Developed by [Gladston](https://github.com/gladstonpierry).
