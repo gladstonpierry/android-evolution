@@ -21,10 +21,6 @@ The project aims to combine information, visual elements, and web development in
 - Custom layout and styling
 - Responsive design
 
-## Project Status
-
-🚧 Under development
-
 ## Author
 
 Developed by [Gladston](https://github.com/Gladston-dev-01).
